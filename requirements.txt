@@ -1,0 +1,10 @@
+torch==1.13.1+cu116
+transformers==4.35.2
+accelerate==0.24.1
+colossalai==0.2.7
+pandas>=1.4.1
+datasets
+loralib
+protobuf
+sentencepiece
+typing_extensions
